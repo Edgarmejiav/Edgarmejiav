@@ -49,33 +49,6 @@ Software Engineer con **+5 años de experiencia** construyendo aplicaciones web 
 
 ---
 
-## 💼 Experiencia Profesional
-
-<details>
-  <summary><strong>Ver trayectoria profesional y logros clave (+5 años)</strong></summary>
-
-
-#### 🏢 **Inetum (Belcorp)** — *Software Engineer* · `Jun 2024 – Actualidad`
-- ⚙️ Desarrollo y optimización de microservicios de misión crítica en **C# (.NET)** y **Node.js**, integrando servicios transaccionales en **Java (Spring Boot)**, **FastAPI** y **React**.
-- 📊 Diseño de flujos **ETL con PostgreSQL**, mejorando el rendimiento de consultas en más de un **30%**.
-- ☁️ Integración con **AWS S3** y plataformas cloud internas garantizando alta disponibilidad y escalabilidad.
-- 🛡️ Implementación de validaciones críticas de seguridad y reducción del **26%** en duplicación de código aplicando Clean Architecture.
-
-#### 🏢 **Datecsoft S.R.L.** — *Full-Stack Developer* · `Oct 2024 – Abr 2025`
-- 🗄️ Lideré el modelado de bases de datos relacionales en **PostgreSQL** integradas con microservicios en **Docker**.
-- 🎨 Creación de interfaces empresariales responsivas con **Angular**, **TypeScript** y **Tailwind CSS**.
-- 📈 Optimización técnica de SEO que incrementó el tráfico orgánico en un **60%**.
-
-#### 🏢 **Alvicom Trading** — *Desarrollador de Software* · `Sep 2021 – Mar 2024`
-- ⚡ Implementación de APIs RESTful en **Node.js**, mejorando el rendimiento del sistema en un **15%** mediante optimización de consultas.
-- 💻 Desarrollo de interfaces reactivas con **React**, **Vue.js**, **TypeScript** y **Tailwind CSS**.
-- ✅ Cobertura de pruebas unitarias superior al **85%** con **Jest** y **Testing Library**.
-
-
-</details>
-
----
-
 ## 🛠️ Lenguajes y Tecnologías
 
 ### 💻 Frontend

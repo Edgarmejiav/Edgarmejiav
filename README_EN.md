@@ -49,33 +49,6 @@ Software Engineer with **5+ years of experience** building scalable, high-perfor
 
 ---
 
-## 💼 Professional Experience
-
-<details>
-  <summary><strong>View career timeline & key achievements (5+ years)</strong></summary>
-
-
-#### 🏢 **Inetum (Belcorp)** — *Software Engineer* · `Jun 2024 – Present`
-- ⚙️ Built and optimized mission-critical microservices in **C# (.NET)** and **Node.js**, integrating transactional services in **Java (Spring Boot)**, **FastAPI**, and **React**.
-- 📊 Designed **PostgreSQL ETL** synchronization pipelines, improving query performance by **30%+**.
-- ☁️ Integrated **AWS S3** and internal cloud platforms to guarantee high availability and scalability.
-- 🛡️ Enforced critical security validations and reduced code duplication by **26%** using Clean Architecture.
-
-#### 🏢 **Datecsoft S.R.L.** — *Full-Stack Developer* · `Oct 2024 – Apr 2025`
-- 🗄️ Led relational database modeling in **PostgreSQL** integrated with **Docker** microservices.
-- 🎨 Built responsive enterprise UIs with **Angular**, **TypeScript**, and **Tailwind CSS**.
-- 📈 Applied technical SEO optimizations that increased organic traffic by **60%**.
-
-#### 🏢 **Alvicom Trading** — *Software Developer* · `Sep 2021 – Mar 2024`
-- ⚡ Engineered **Node.js** RESTful APIs, improving system performance by **15%** via query optimization.
-- 💻 Developed reactive web interfaces with **React**, **Vue.js**, **TypeScript**, and **Tailwind CSS**.
-- ✅ Achieved **>85% unit test coverage** using **Jest** and **Testing Library**.
-
-
-</details>
-
----
-
 ## 🛠️ Tech Stack & Tools
 
 ### 💻 Frontend

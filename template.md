@@ -38,17 +38,6 @@
 
 ---
 
-## 💼 @EXPERIENCE_TITLE
-
-<details>
-  <summary><strong>@EXPERIENCE_SUMMARY</strong></summary>
-
-@EXPERIENCE_CONTENT
-
-</details>
-
----
-
 ## 🛠️ @TECH_TITLE
 
 ### 💻 @TECH_FRONTEND
