@@ -9,6 +9,7 @@ PLACEHOLDER_MAP = {
     "@TECH_FRONTEND": "tech_frontend",
     "@TECH_BACKEND": "tech_backend",
     "@TECH_DEVOPS": "tech_devops",
+    "@TECH_AI": "tech_ai",
     "@STATS_TITLE": "stats_title",
     "@COLLABORATIONS_TITLE": "collaborations",
     "@COLLABORATIONS_DESC": "colDes",

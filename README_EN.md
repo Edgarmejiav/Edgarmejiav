@@ -22,7 +22,7 @@
 
 ### ⚡ Hey! 👋 I'm Edgar
 
-> Software Engineer with **5+ years of experience** in software development (**Node.js**, **Python**, **Java**, **Linux**), working with technologies like **React**, **Vue**, **Angular**, **NestJS**, **C#**, and **PostgreSQL**. Specialized in building scalable, efficient solutions across both frontend and backend, and experienced in leading multidisciplinary teams to drive collaboration and innovation.
+> Software Engineer with **5+ years of experience** in software development (**Node.js**, **Python**, **Java**, **Linux**), working with technologies like **React**, **Vue**, **Angular**, **NestJS**, **C#**, and **PostgreSQL**. Specialized in building scalable, efficient solutions across both frontend and backend, leveraging **AI, LLMs, and agentic workflows (Claude, Gemini, Antigravity)** to ship faster and smarter.
 
 <br />
 
@@ -37,6 +37,15 @@
 | <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,redux,next,vue,angular,tailwind,bootstrap,materialui,styledcomponents,webpack,vite,storybook&perline=4" alt="Frontend technologies" /> | <img src="https://skillicons.dev/icons?i=cs,dotnet,java,spring,py,fastapi,nestjs,nodejs,express,postgres,mongodb,mysql&perline=4" alt="Backend and database technologies" /> | <img src="https://skillicons.dev/icons?i=docker,linux,aws,azure,githubactions,vercel,jest,selenium,postman,git,figma,jira,notion&perline=4" alt="DevOps, cloud, and tools" /> |
 
 </div>
+
+### 🤖 AI, LLMs & Agentic Workflows
+<p align="center">
+  <img alt="Claude" src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img alt="Antigravity (AGY)" src="https://img.shields.io/badge/Antigravity_(AGY)-6366f1?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img alt="Gemini" src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img alt="LLMs" src="https://img.shields.io/badge/LLMs-111827?style=for-the-badge&logo=openai&logoColor=white" />
+  <img alt="AI Agents & MCP" src="https://img.shields.io/badge/AI_Agents_%26_MCP-4f46e5?style=for-the-badge&logo=probot&logoColor=white" />
+</p>
 
 <br />
 

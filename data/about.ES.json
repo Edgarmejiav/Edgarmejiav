@@ -1,10 +1,11 @@
 {
   "header": "¡Hey! 👋 Soy Edgar",
-  "bio": "Software Engineer con **+5 años de experiencia** en desarrollo de software (**Node.js**, **Python**, **Java**, **Linux**), utilizando frameworks y tecnologías como **React**, **Vue**, **Angular**, **NestJS**, **C#** y **PostgreSQL**. Especializado en crear soluciones escalables y eficientes tanto en frontend como en backend, con experiencia liderando equipos multidisciplinarios para impulsar la colaboración y la innovación.",
+  "bio": "Software Engineer con **+5 años de experiencia** en desarrollo de software (**Node.js**, **Python**, **Java**, **Linux**), utilizando frameworks y tecnologías como **React**, **Vue**, **Angular**, **NestJS**, **C#** y **PostgreSQL**. Especializado en crear soluciones escalables y eficientes tanto en frontend como en backend, integrando **IA, LLMs y flujos agénticos (Claude, Gemini, Antigravity)** para desarrollar más rápido y con mayor impacto.",
   "skill": "Lenguajes y Tecnologías",
   "tech_frontend": "Frontend",
   "tech_backend": "Backend y Bases de Datos",
   "tech_devops": "DevOps, Cloud y Herramientas",
+  "tech_ai": "IA, LLMs y Flujos Agénticos",
   "stats_title": "GitHub Analytics & Stats",
   "collaborations": "Colaboraciones",
   "colDes": "**¡Estoy abierto a colaboraciones interesantes!** Si tienes un proyecto en mente o crees que puedo contribuir a tu equipo, no dudes en contactarme. Estoy dispuesto a explorar nuevas oportunidades y aportar mis habilidades a proyectos innovadores."
