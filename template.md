@@ -3,21 +3,21 @@
 </p>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/legamejiav/" target="_blank">
-    <img src="https://avatars.githubusercontent.com/u/35704346?v=4" style="border-radius: 50%; border: 3px solid #6366f1; box-shadow: 0 4px 10px rgba(0,0,0,0.3);" height="120px" width="120px" alt="Edgar Mejía Vásquez" />
-  </a>
-  <h1 align="center">Edgar Mejía Vásquez</h1>
-  <p align="center"><strong>🚀 Software Engineer | Full-Stack Developer</strong></p>
-  
-  <p align="center">
+  <h1>Edgar Mejía Vásquez</h1>
+  <p><strong>@ROLE_TAGLINE</strong></p>
+
+  <p>
     <a href="https://www.lega.dev" target="_blank">
-      <img alt="Website" src="https://img.shields.io/badge/Website-3b5998?style=for-the-badge&logo=google-chrome&logoColor=white"/>
+      <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-lega.dev-6366f1?style=for-the-badge&logo=vercel&logoColor=white" />
     </a>
     <a href="https://www.linkedin.com/in/legamejiav/" target="_blank">
-      <img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-0e76a8?style=for-the-badge&logo=Linkedin&logoColor=white"/>
+      <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
     </a>
     <a href="mailto:legamejiav@gmail.com">
-      <img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+      <img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    </a>
+    <a href="https://www.tiktok.com/@legadev" target="_blank">
+      <img alt="TikTok" src="https://img.shields.io/badge/TikTok-%40legadev-111827?style=for-the-badge&logo=tiktok&logoColor=white" />
     </a>
   </p>
 </div>
@@ -28,36 +28,47 @@
 
 @ABOUT_BIO
 
----
-
-## 🛠️ @ABOUT_SKILL
-
-### 💻 Frontend
-<p align="center">
-  <a href="https://www.linkedin.com/in/legamejiav/">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,redux,next,vue,angular,tailwind,bootstrap,materialui,styledcomponents,webpack,vite,storybook" />
-  </a>
-</p>
-
-### ⚙️ Backend & Databases
-<p align="center">
-  <a href="https://www.linkedin.com/in/legamejiav/">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,java,spring,py,fastapi,nestjs,nodejs,express,postgres,mongodb,mysql" />
-  </a>
-</p>
-
-### ☁️ DevOps, Cloud & Tools
-<p align="center">
-  <a href="https://www.linkedin.com/in/legamejiav/">
-    <img src="https://skillicons.dev/icons?i=docker,linux,aws,azure,githubactions,vercel,jest,selenium,postman,git,figma,jira,notion" />
-  </a>
-</p>
-
-
+@ABOUT_HIGHLIGHTS
 
 ---
 
-## 📈 GitHub Analytics & Stats
+## 🚀 @PROJECTS_TITLE
+
+@PROJECTS_CONTENT
+
+---
+
+## 💼 @EXPERIENCE_TITLE
+
+<details>
+  <summary><strong>@EXPERIENCE_SUMMARY</strong></summary>
+
+@EXPERIENCE_CONTENT
+
+</details>
+
+---
+
+## 🛠️ @TECH_TITLE
+
+### 💻 @TECH_FRONTEND
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,next,astro,vue,angular,redux,tailwind,html,css,vite,webpack,storybook&perline=14" alt="Frontend technologies" />
+</p>
+
+### ⚙️ @TECH_BACKEND
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,cs,dotnet,java,spring,py,fastapi,rust,postgres,mongodb,mysql&perline=13" alt="Backend and database technologies" />
+</p>
+
+### ☁️ @TECH_DEVOPS
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker,linux,aws,azure,githubactions,vercel,jest,selenium,postman,git,figma,jira,notion&perline=13" alt="DevOps, cloud, and tools" />
+</p>
+
+---
+
+## 📈 @STATS_TITLE
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Edgarmejiav&theme=blueberry&hide_border=true" alt="GitHub Streak" />
@@ -66,14 +77,14 @@
 <br />
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Edgarmejiav&theme=blueberry" alt="Profile Details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Edgarmejiav&theme=blueberry" alt="GitHub Profile Details" />
   <br />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Edgarmejiav&theme=blueberry&exclude=CSS,ShaderLab" alt="Languages" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Edgarmejiav&theme=blueberry&exclude=CSS,ShaderLab" alt="Commits" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Edgarmejiav&theme=blueberry&exclude=CSS,ShaderLab" alt="Repositories per Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Edgarmejiav&theme=blueberry&exclude=CSS,ShaderLab" alt="Most Committed Languages" />
 </div>
 
 ---
 
-## 🤝 @ABOUT_COLLABORATIONS
+## 🤝 @COLLABORATIONS_TITLE
 
-**@ABOUT_COLLDES**
+@COLLABORATIONS_DESC
