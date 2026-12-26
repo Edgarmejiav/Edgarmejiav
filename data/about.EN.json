@@ -1,15 +1,11 @@
 {
-  "role_tagline": "🚀 Software Engineer · Full-Stack Developer · Microservices Architect",
   "header": "Hey! 👋 I'm Edgar",
-  "bio": "Software Engineer with **5+ years of experience** building scalable, high-performance web applications, APIs, and microservices for multinational companies across **LATAM and Europe**. I focus on clean architecture, database optimization, and delivering real-world impact across both frontend and backend.",
-  "highlights": "- 🔭 Currently working as a **Software Engineer** — building mission-critical microservices & ETL pipelines\n- 🌎 Based in **Peru** · Experienced with distributed global teams (Spanish native, English professional)\n- 🎤 Tech community speaker (**AforShow** on Twitch, 300+ live attendees) & Systems Engineering graduate (UNC)\n- 💬 Ask me about **Node.js, .NET, Spring Boot, React, TypeScript, PostgreSQL, Docker & AWS**\n- 🌐 Check out my portfolio at **[lega.dev](https://www.lega.dev)**",
-  "projects_title": "Featured Projects",
-  "projects_content": "| Project | Description | Tech Stack | Links |\n| :--- | :--- | :--- | :---: |\n| **LegaFly** | Interactive 3D globe web app that turns travel itineraries into cinematic videos with in-browser MP4/WebM export | React 19, Three.js, TypeScript, WebCodecs | [Repo](https://github.com/Edgarmejiav/legaFly) · [Live](https://legafly.vercel.app) |\n| **LegaMap** | Interactive 3D travel atlas for tracking visited countries and Peruvian departments | TypeScript, 3D Web | [Repo](https://github.com/Edgarmejiav/legamap) |\n| **Gemini Float** | Lightweight Linux desktop floating window app for instant access to Google Gemini (`Ctrl+Space`) | Rust, Linux Desktop | [Repo](https://github.com/Edgarmejiav/gemini-float) |\n| **generate-fake-commit** | Published CLI tool for generating git commits to test workflows and contribution graphs | Node.js, JavaScript, CLI | [Repo](https://github.com/Edgarmejiav/generate-fake-commit) · [npm](https://www.npmjs.com/package/generate-fake-commit) |\n| **lega.dev** | Personal developer portfolio with editorial animations, experience timeline, and interactive app showcase | Astro, Tailwind CSS, TypeScript | [Repo](https://github.com/Edgarmejiav/edgarmejiav-web) · [Live](https://www.lega.dev) |\n| **LegaFotos** | Minimalist personal photography gallery and showcase | Astro, Web | [Repo](https://github.com/Edgarmejiav/photography-lega) · [Live](https://legafotos.vercel.app) |",
-  "skill": "Tech Stack & Tools",
+  "bio": "Software Engineer with **5+ years of experience** in software development (**Node.js**, **Python**, **Java**, **Linux**), working with technologies like **React**, **Vue**, **Angular**, **NestJS**, **C#**, and **PostgreSQL**. Specialized in building scalable, efficient solutions across both frontend and backend, and experienced in leading multidisciplinary teams to drive collaboration and innovation.",
+  "skill": "Languages & Technologies",
   "tech_frontend": "Frontend",
   "tech_backend": "Backend & Databases",
   "tech_devops": "DevOps, Cloud & Tools",
-  "stats_title": "GitHub Analytics",
-  "collaborations": "Let's Connect",
-  "colDes": "I'm always open to exciting collaborations, open-source projects, and challenging engineering opportunities. Feel free to reach out via [Email](mailto:legamejiav@gmail.com) or [LinkedIn](https://www.linkedin.com/in/legamejiav/)!"
+  "stats_title": "GitHub Analytics & Stats",
+  "collaborations": "Collaborations",
+  "colDes": "**I'm open to interesting collaborations!** If you have an exciting project in mind or think I can contribute to your team, feel free to reach out. I'm always eager to explore new opportunities and bring my skills to innovative projects."
 }

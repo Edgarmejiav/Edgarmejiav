@@ -3,16 +3,12 @@ from getdata import DEFAULT_LANG
 ABOUT_NAME_FILE = "about"
 
 PLACEHOLDER_MAP = {
-    "@ROLE_TAGLINE": "role_tagline",
     "@ABOUT_HEADER": "header",
     "@ABOUT_BIO": "bio",
-    "@ABOUT_HIGHLIGHTS": "highlights",
     "@TECH_TITLE": "skill",
     "@TECH_FRONTEND": "tech_frontend",
     "@TECH_BACKEND": "tech_backend",
     "@TECH_DEVOPS": "tech_devops",
-    "@PROJECTS_TITLE": "projects_title",
-    "@PROJECTS_CONTENT": "projects_content",
     "@STATS_TITLE": "stats_title",
     "@COLLABORATIONS_TITLE": "collaborations",
     "@COLLABORATIONS_DESC": "colDes",
