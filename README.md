@@ -28,7 +28,7 @@
 
 Software Engineer with **5+ years of experience** building scalable, high-performance web applications, APIs, and microservices for multinational companies across **LATAM and Europe**. I focus on clean architecture, database optimization, and delivering real-world impact across both frontend and backend.
 
-- 🔭 Currently a **Software Engineer** at **Inetum (Belcorp)** — building mission-critical microservices & ETL pipelines
+- 🔭 Currently working as a **Software Engineer** — building mission-critical microservices & ETL pipelines
 - 🌎 Based in **Peru** · Experienced with distributed global teams (Spanish native, English professional)
 - 🎤 Tech community speaker (**AforShow** on Twitch, 300+ live attendees) & Systems Engineering graduate (UNC)
 - 💬 Ask me about **Node.js, .NET, Spring Boot, React, TypeScript, PostgreSQL, Docker & AWS**

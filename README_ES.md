@@ -28,7 +28,7 @@
 
 Software Engineer con **+5 años de experiencia** construyendo aplicaciones web escalables, APIs y microservicios de alto rendimiento para empresas multinacionales en **LATAM y Europa**. Enfocado en arquitectura limpia, optimización de bases de datos e impacto real tanto en frontend como en backend.
 
-- 🔭 Actualmente **Software Engineer** en **Inetum (Belcorp)** — desarrollando microservicios críticos y procesos ETL
+- 🔭 Actualmente trabajando como **Software Engineer** — desarrollando microservicios críticos y procesos ETL
 - 🌎 Desde **Perú** · Experiencia trabajando con equipos distribuidos globales (Español nativo, Inglés profesional)
 - 🎤 Conferencista en comunidad tech (**AforShow** en Twitch, +300 asistentes) e Ing. de Sistemas (UNC)
 - 💬 Pregúntame sobre **Node.js, .NET, Spring Boot, React, TypeScript, PostgreSQL, Docker y AWS**
